@@ -1,0 +1,6 @@
+{
+  "name": "ChainAttribution",
+  "description": "Blockchain forensic intelligence, transaction tracing, and VASP attribution platform for investigators and compliance analysts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
